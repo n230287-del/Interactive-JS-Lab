@@ -30,6 +30,13 @@ gsap.from("#heading", {
 });
 
 
+// 8. Anime.js
+anime({
+    targets: ".welcome h2",
+    opacity: [0, 1],
+    duration: 500
+});
+
 // Shopping Cart
 let cart = [];
 
