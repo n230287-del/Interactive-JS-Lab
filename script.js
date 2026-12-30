@@ -7,6 +7,17 @@ new Typed("#typing", {
     loop: true
 });
 
+// 2. Particles.js
+particlesJS("particles-js", {
+    particles: {
+        number: { value: 8 },
+        color: { value: "#ffffff" },
+        size: { value: 2 },
+        move: { enable: true, speed: 1 },
+        line_linked: { enable: false }
+    }
+});
+
 
 
 // Shopping Cart
