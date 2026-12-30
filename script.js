@@ -131,7 +131,7 @@ document.getElementById("place").onclick = function() {
         if (name && name.trim()) {
             orders++;
             counter.update(orders);
-            alert("Order placed successfully!");
+            alert("Thank you, " + name + "! Your order has been placed successfully!");
 
             cart = [];
             displayCart();
