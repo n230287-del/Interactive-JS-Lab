@@ -17,7 +17,17 @@ particlesJS("particles-js", {
         line_linked: { enable: false }
     }
 });
+// 3. Vanilla Tilt.js
+VanillaTilt.init(document.querySelectorAll("[data-tilt]"), {
+    max: 2,
+    speed: 200
+});
 
+// 4. GSAP
+gsap.from("#heading", {
+    opacity: 0,
+    duration: 0.5
+});
 
 
 // Shopping Cart
