@@ -29,8 +29,13 @@ gsap.from("#heading", {
     duration: 0.5
 });
 
+// 5. AOS Animation
+AOS.init({
+    duration: 800,
+    once: true
+});
 
-// 8. Anime.js
+// 6. Anime.js
 anime({
     targets: ".welcome h2",
     opacity: [0, 1],
